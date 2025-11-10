@@ -1,0 +1,5 @@
+  git add index.html
+  git commit -m "Ajout de la page d'accueil"
+  git branch nouvelle-fonction
+  git checkout nouvelle-fonction
+git/Github est un laguage de gestion de version
